@@ -1,0 +1,36 @@
+name: Bug Report
+description: Report a crash, installation problem, or unexpected behavior in IteraBot
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: IteraBot Version
+      placeholder: e.g. v0.2.23
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating System
+      options:
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Linux (x86_64)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and the steps to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Log Excerpt (Optional)
+      description: "Windows log path: `%USERPROFILE%\\iteracompute\\logs\\desktop.log` (please remove any personal information or tokens)."
+      render: text

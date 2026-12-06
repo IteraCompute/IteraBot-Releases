@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official Website
+    url: https://iteracompute.com
+    about: Learn more about IteraCompute and IteraBot.
+  - name: Download All Releases
+    url: https://github.com/IteraCompute/IteraBot-Releases/releases
+    about: Browse and download the latest or historical desktop installers.
+  - name: Support & Security Contact
+    url: https://iteracompute.com/company.html#contact
+    about: Reach the IteraCompute team for account, billing, or private security inquiries.
