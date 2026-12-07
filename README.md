@@ -208,7 +208,7 @@ Download [`iterabot_0.2.24_amd64.deb`](https://github.com/IteraCompute/IteraBot-
 ```bash
 # 1. Verify SHA-256 (v0.2.24)
 sha256sum iterabot_0.2.24_amd64.deb
-# Expected: 965a5db29a8a77e2f33cd0955eb6950eb12b0a4d50a85c50ab9f656df96daaff
+# Expected: 7f04809af01341c988130b7c6ec4686c581d1e0c2bd9b129913c2d3d3028a8d8
 
 # 2. Install (resolves GTK / NSS / ALSA / libsecret / Python dependencies automatically)
 sudo apt install ./iterabot_0.2.24_amd64.deb
