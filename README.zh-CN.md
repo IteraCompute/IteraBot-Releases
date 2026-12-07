@@ -36,7 +36,7 @@
     <img src="https://img.shields.io/github/downloads/IteraCompute/IteraBot-Releases/total?style=for-the-badge&color=10B981&label=%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD" alt="累计下载" />
   </a>
   <a href="#downloads">
-    <img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E5%B9%B3%E5%8F%B0-Windows%20x64-090D16?style=for-the-badge&logo=windows&logoColor=white" alt="Windows x64" />
+    <img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E5%B9%B3%E5%8F%B0-Windows%20%7C%20Linux%20x64-090D16?style=for-the-badge&logo=linux&logoColor=white" alt="Windows 与 Linux x64" />
   </a>
   <a href="#languages">
     <img src="https://img.shields.io/badge/%E7%95%8C%E9%9D%A2%E8%AF%AD%E8%A8%80-16%20%E7%A7%8D%E5%86%85%E7%BD%AE-6366F1?style=for-the-badge" alt="16 种内置语言" />
@@ -72,18 +72,19 @@
 
 本仓库是 **IteraBot** 的**官方公开下载中心与应用内自动更新源**。你可以直接下载最新安装包，也可以前往 [GitHub Releases 归档页](https://github.com/IteraCompute/IteraBot-Releases/releases) 按需获取任意历史版本。
 
-### 最新正式包 · `v0.2.23`（2026-12-06）
+### 最新正式包 · Linux `v0.2.24`（2026-12-07）& Windows `v0.2.23`（2026-12-06）
 
 | 平台 | 架构 | 安装包类型 | 大小 | 状态 | 下载链接 |
 | --- | --- | --- | ---: | --- | --- |
 | **Windows 10 / 11** | `x64` | NSIS 安装包（`.exe`）· 支持应用内自动更新 | 224.9 MB | ✅ 立即下载 | **[下载 v0.2.23](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe)** · [更新说明](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/SHA256SUMS.txt) |
 | **macOS** | Apple Silicon / Intel | `.dmg` / `.app` | — | 🔜 即将推出 | [关注 Releases](https://github.com/IteraCompute/IteraBot-Releases/releases) |
-| **Linux** | `x86_64` | `.deb` / AppImage | — | 🔜 即将推出 | [关注 Releases](https://github.com/IteraCompute/IteraBot-Releases/releases) |
+| **Linux（Ubuntu / Debian）** | `x86_64` | Debian 安装包（`.deb`） | 435.4 MB | ✅ 立即下载 | **[下载 v0.2.24](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb)** · [更新说明](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/SHA256SUMS-linux.txt) |
 
 > **官网跳转与固定入口链接**
 > - 最新版本发布页：`https://github.com/IteraCompute/IteraBot-Releases/releases/latest`
 > - 全部版本列表页：`https://github.com/IteraCompute/IteraBot-Releases/releases`
 > - 最新 Windows x64 直链：`https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe`
+> - 最新 Linux x64（`.deb`）直链：`https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb`
 
 <a id="all-versions"></a>
 
@@ -93,7 +94,8 @@
 
 | 版本号 | 发布日期 | 平台 | 大小 | 安装包直链 | 发行说明 |
 | --- | --- | --- | ---: | --- | --- |
-| **`v0.2.23`（最新）** | 2026-12-06 | Windows x64 | 224.9 MB | [`Iterabot-0.2.23-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe) | [更新日志与校验值](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) |
+| **`v0.2.24`（Linux 最新）** | 2026-12-07 | Linux x64（`.deb`） | 435.4 MB | [`iterabot_0.2.24_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb) | [更新日志与校验值](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) |
+| **`v0.2.23`（Windows 最新）** | 2026-12-06 | Windows x64 | 224.9 MB | [`Iterabot-0.2.23-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe) | [更新日志与校验值](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) |
 | `v0.2.22` | 2026-12-03 | Windows x64 | 220.1 MB | [`Iterabot-0.2.22-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.22/Iterabot-0.2.22-windows-x64-setup.exe) | [更新日志](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.22) |
 | `v0.2.21` | 2026-12-01 | Windows x64 | 215.2 MB | [`Iterabot-0.2.21-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.21/Iterabot-0.2.21-windows-x64-setup.exe) | [更新日志](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.21) |
 | `v0.2.20` | 2026-11-29 | Windows x64 | 195.0 MB | [`Iterabot-0.2.20-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.20/Iterabot-0.2.20-windows-x64-setup.exe) | [更新日志](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.20) |
@@ -167,7 +169,7 @@ IteraBot 将自然对话、版本化文档工作区、内置交互浏览器、�
 
 <a id="quick-start"></a>
 
-## 🚀 快速开始（Windows x64）
+## 🚀 快速开始（Windows x64 & Linux x64）
 
 ### 1. 环境确认
 
@@ -199,7 +201,18 @@ C930CF20D782318E6C114AC4C37571A8C01DD1C9AEA01F02B80E68B9E630D7E8
 4. 按提示在浏览器中完成 **IteraCompute** 账号授权；或进入「设置 → 模型」配置自定义模型服务与本地模型。
 5. 在底部输入框发送消息、拖入文件，或点击输入框旁的**实时通话**按钮直接语音交流。
 
-### 4. 自动更新与卸载
+### 4. Linux x64（`.deb`）安装与校验
+
+下载 [`iterabot_0.2.24_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb)，核对 SHA-256 校验值后使用 `apt` 安装：
+
+```bash
+sha256sum iterabot_0.2.24_amd64.deb
+# 预期值：f10432ee5e287ac031f8bb9ea4c81f8413f3e0402a3a2340ecf6f89c35da65ca
+
+sudo apt install ./iterabot_0.2.24_amd64.deb
+```
+
+### 5. 自动更新与卸载
 
 - **应用内自动更新**：客户端启动约 15 秒后及运行期间每小时自动检查本仓库更新。新版下载就绪后，「工作区」旁会出现蓝色「更新」按钮，点击「重启以更新」即可平滑升级，原有账号、会话与工作文件完整保留。
 - **卸载**：可在 Windows「设置 → 应用 → 已安装的应用」中卸载 IteraBot。卸载前如需留存历史记录，请先退出应用并备份下方用户数据目录。
@@ -261,9 +274,9 @@ IteraBot 原生内置 16 种桌面界面语言，可在「设置 → 外观 / �
 </details>
 
 <details>
-<summary><strong>什么时候支持 macOS 和 Linux 安装包？</strong></summary>
+<summary><strong>什么时候支持 macOS 安装包？</strong></summary>
 
-当前公开下载通道优先提供 Windows x64 正式安装包。macOS 与 Linux 安装包就绪后，将直接发布在同一个 [Releases 页面](https://github.com/IteraCompute/IteraBot-Releases/releases)。
+目前本仓库已提供 Windows x64（`.exe`）与 Linux x64（`.deb`，自 `v0.2.24` 起）正式安装包；macOS 安装包就绪后也将发布在同一个 [Releases 页面](https://github.com/IteraCompute/IteraBot-Releases/releases)。
 </details>
 
 <details>

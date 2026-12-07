@@ -36,7 +36,7 @@
     <img src="https://img.shields.io/github/downloads/IteraCompute/IteraBot-Releases/total?style=for-the-badge&color=10B981&label=Downloads" alt="Downloads" />
   </a>
   <a href="#downloads">
-    <img src="https://img.shields.io/badge/Platform-Windows%20x64-090D16?style=for-the-badge&logo=windows&logoColor=white" alt="Windows x64" />
+    <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20x64-090D16?style=for-the-badge&logo=linux&logoColor=white" alt="Windows x64" />
   </a>
   <a href="#languages">
     <img src="https://img.shields.io/badge/UI%20Languages-16%20Built--in-6366F1?style=for-the-badge" alt="16 UI Languages" />
@@ -71,13 +71,13 @@
 
 このリポジトリは **IteraBot** の**公式公開ダウンロードおよびアプリ内自動アップデート配信チャネル**です。最新版または [GitHub Releases アーカイブ](https://github.com/IteraCompute/IteraBot-Releases/releases) から任意の過去バージョンをダウンロードできます。
 
-### 最新リリース · `v0.2.23`（2026-12-06）
+### 最新リリース · Linux `v0.2.24`（2026-12-07）& Windows `v0.2.23`（2026-12-06）
 
 | プラットフォーム | アーキテクチャ | パッケージ | サイズ | 状態 | ダウンロード |
 | --- | --- | --- | ---: | --- | --- |
 | **Windows 10 / 11** | `x64` | NSIS インストーラー（`.exe`）· 自動更新対応 | 224.9 MB | ✅ 公開中 | **[v0.2.23 をダウンロード](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe)** · [リリースノート](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/SHA256SUMS.txt) |
 | **macOS** | Apple Silicon / Intel | `.dmg` / `.app` | — | 🔜 予定 | [Releases を確認](https://github.com/IteraCompute/IteraBot-Releases/releases) |
-| **Linux** | `x86_64` | `.deb` / AppImage | — | 🔜 予定 | [Releases を確認](https://github.com/IteraCompute/IteraBot-Releases/releases) |
+| **Linux (Ubuntu / Debian)** | `x86_64` | Debian パッケージ（`.deb`） | 435.4 MB | ✅ 公開中 | **[v0.2.24 をダウンロード](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb)** · [リリースノート](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/SHA256SUMS-linux.txt) |
 
 <a id="all-versions"></a>
 
@@ -87,7 +87,8 @@
 
 | バージョン | 公開日 | プラットフォーム | サイズ | 直接ダウンロード | リリースノート |
 | --- | --- | --- | ---: | --- | --- |
-| **`v0.2.23`（最新）** | 2026-12-06 | Windows x64 | 224.9 MB | [`Iterabot-0.2.23-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe) | [詳細・SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) |
+| **`v0.2.24`（Linux 最新）** | 2026-12-07 | Linux x64 (`.deb`) | 435.4 MB | [`iterabot_0.2.24_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb) | [詳細・SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) |
+| **`v0.2.23`（Windows 最新）** | 2026-12-06 | Windows x64 | 224.9 MB | [`Iterabot-0.2.23-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe) | [詳細・SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) |
 | `v0.2.22` | 2026-12-03 | Windows x64 | 220.1 MB | [`Iterabot-0.2.22-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.22/Iterabot-0.2.22-windows-x64-setup.exe) | [詳細](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.22) |
 | `v0.2.21` | 2026-12-01 | Windows x64 | 215.2 MB | [`Iterabot-0.2.21-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.21/Iterabot-0.2.21-windows-x64-setup.exe) | [詳細](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.21) |
 | `v0.2.20` | 2026-11-29 | Windows x64 | 195.0 MB | [`Iterabot-0.2.20-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.20/Iterabot-0.2.20-windows-x64-setup.exe) | [詳細](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.20) |

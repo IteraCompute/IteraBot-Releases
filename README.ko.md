@@ -36,7 +36,7 @@
     <img src="https://img.shields.io/github/downloads/IteraCompute/IteraBot-Releases/total?style=for-the-badge&color=10B981&label=Downloads" alt="Downloads" />
   </a>
   <a href="#downloads">
-    <img src="https://img.shields.io/badge/Platform-Windows%20x64-090D16?style=for-the-badge&logo=windows&logoColor=white" alt="Windows x64" />
+    <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20x64-090D16?style=for-the-badge&logo=linux&logoColor=white" alt="Windows x64" />
   </a>
   <a href="#languages">
     <img src="https://img.shields.io/badge/UI%20Languages-16%20Built--in-6366F1?style=for-the-badge" alt="16 UI Languages" />
@@ -71,13 +71,13 @@
 
 이 저장소는 **IteraBot**의 **공식 공개 다운로드 센터 및 인앱 자동 업데이트 채널**입니다. 최신 버전을 바로 다운로드하거나 [GitHub Releases 아카이브](https://github.com/IteraCompute/IteraBot-Releases/releases)에서 이전 버전을 선택할 수 있습니다.
 
-### 최신 릴리스 · `v0.2.23` (2026-12-06)
+### 최신 릴리스 · Linux `v0.2.24` (2026-12-07) & Windows `v0.2.23` (2026-12-06)
 
 | 플랫폼 | 아키텍처 | 패키지 | 크기 | 상태 | 다운로드 |
 | --- | --- | --- | ---: | --- | --- |
 | **Windows 10 / 11** | `x64` | NSIS 설치 파일 (`.exe`) · 자동 업데이트 지원 | 224.9 MB | ✅ 사용 가능 | **[v0.2.23 다운로드](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe)** · [릴리스 노트](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/SHA256SUMS.txt) |
 | **macOS** | Apple Silicon / Intel | `.dmg` / `.app` | — | 🔜 예정 | [Releases 확인](https://github.com/IteraCompute/IteraBot-Releases/releases) |
-| **Linux** | `x86_64` | `.deb` / AppImage | — | 🔜 예정 | [Releases 확인](https://github.com/IteraCompute/IteraBot-Releases/releases) |
+| **Linux (Ubuntu / Debian)** | `x86_64` | Debian 패키지 (`.deb`) | 435.4 MB | ✅ 사용 가능 | **[v0.2.24 다운로드](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb)** · [릴리스 노트](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/SHA256SUMS-linux.txt) |
 
 <a id="all-versions"></a>
 
@@ -87,7 +87,8 @@
 
 | 버전 | 릴리스 날짜 | 플랫폼 | 크기 | 직접 다운로드 | 릴리스 노트 |
 | --- | --- | --- | ---: | --- | --- |
-| **`v0.2.23` (최신)** | 2026-12-06 | Windows x64 | 224.9 MB | [`Iterabot-0.2.23-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe) | [노트 & SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) |
+| **`v0.2.24` (Linux 최신)** | 2026-12-07 | Linux x64 (`.deb`) | 435.4 MB | [`iterabot_0.2.24_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb) | [노트 & SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) |
+| **`v0.2.23` (Windows 최신)** | 2026-12-06 | Windows x64 | 224.9 MB | [`Iterabot-0.2.23-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe) | [노트 & SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) |
 | `v0.2.22` | 2026-12-03 | Windows x64 | 220.1 MB | [`Iterabot-0.2.22-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.22/Iterabot-0.2.22-windows-x64-setup.exe) | [노트](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.22) |
 | `v0.2.21` | 2026-12-01 | Windows x64 | 215.2 MB | [`Iterabot-0.2.21-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.21/Iterabot-0.2.21-windows-x64-setup.exe) | [노트](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.21) |
 | `v0.2.20` | 2026-11-29 | Windows x64 | 195.0 MB | [`Iterabot-0.2.20-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.20/Iterabot-0.2.20-windows-x64-setup.exe) | [노트](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.20) |
