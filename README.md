@@ -203,19 +203,28 @@ C930CF20D782318E6C114AC4C37571A8C01DD1C9AEA01F02B80E68B9E630D7E8
 
 ### 4. Linux x64 (`.deb`) Installation & Checksum Verification
 
-Download [`iterabot_0.2.24_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb), verify its SHA-256 checksum, and install with `apt`:
+Download [`iterabot_0.2.24_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb) (`435.4 MB`), verify its SHA-256 checksum, and install with `apt`:
 
 ```bash
+# 1. Verify SHA-256 (v0.2.24)
 sha256sum iterabot_0.2.24_amd64.deb
-# Expected: f10432ee5e287ac031f8bb9ea4c81f8413f3e0402a3a2340ecf6f89c35da65ca
+# Expected: 965a5db29a8a77e2f33cd0955eb6950eb12b0a4d50a85c50ab9f656df96daaff
 
+# 2. Install (resolves GTK / NSS / ALSA / libsecret / Python dependencies automatically)
 sudo apt install ./iterabot_0.2.24_amd64.deb
+
+# 3. Launch from your application menu or terminal
+iterabot
+
+# 4. Uninstall at any time (keeps your personal data in ~/iteracompute/)
+sudo apt remove iterabot
 ```
 
 ### 5. Automatic In-App Updates & Uninstall
 
-- **Auto-Updates:** IteraBot checks this repository ~15 seconds after launch and hourly while running. When a new version finishes downloading, a blue **Updates** button appears beside **Workspace**. Click **Restart to update** to upgrade seamlessly while keeping your account, sessions, and local files intact.
-- **Uninstall:** Open **Windows Settings → Apps → Installed apps** and uninstall IteraBot. Your personal workspace files under `%USERPROFILE%\iteracompute` can be backed up separately before removal.
+- **Auto-Updates (Windows x64):** IteraBot checks this repository ~15 seconds after launch and hourly while running. When a new version finishes downloading, a blue **Updates** button appears beside **Workspace**. Click **Restart to update** to upgrade seamlessly while keeping your account, sessions, and local files intact.
+- **Upgrading on Linux:** Download the latest `.deb` from [Releases](https://github.com/IteraCompute/IteraBot-Releases/releases) and run `sudo apt install ./iterabot_<version>_amd64.deb`.
+- **Uninstall:** On Windows, open **Windows Settings → Apps → Installed apps** and uninstall IteraBot. On Linux, run `sudo apt remove iterabot`. Your personal workspace files under `%USERPROFILE%\iteracompute` (Windows) or `~/iteracompute` (Linux) remain intact and can be backed up separately.
 
 ---
 
@@ -225,19 +234,19 @@ sudo apt install ./iterabot_0.2.24_amd64.deb
 
 | Data Layer | Where It Lives | Control & Safeguards |
 | --- | --- | --- |
-| **Conversations, Documents & Logs** | Locally on your computer (`%USERPROFILE%\iteracompute`) | Stays on disk; back up or delete any time |
+| **Conversations, Documents & Logs** | Locally on your computer (`%USERPROFILE%\iteracompute` on Windows, `~/iteracompute/` on Linux) | Stays on disk; back up or delete any time |
 | **Credentials & Connected App Tokens** | Encrypted local vault on your device | Per-assistant & read/write scoped; revocable immediately |
 | **Model Inference** | IteraCompute API or your chosen model provider | Only prompts/context for the active turn are sent to the configured model |
 | **External Actions (Email, Publishing, Commands)** | Executed only with your permission | Sensitive writes present explicit preview & approval cards |
 
-### Local Data Directories (Windows)
+### Local Data Directories
 
-| Purpose | File Explorer Path |
-| --- | --- |
-| Full IteraBot user profile (for backup) | `%USERPROFILE%\iteracompute` |
-| Main assistant workspace files | `%USERPROFILE%\iteracompute\bot` |
-| Conversations, documents & local settings | `%USERPROFILE%\iteracompute\data` |
-| Desktop runtime log | `%USERPROFILE%\iteracompute\logs\desktop.log` |
+| Purpose | Windows Path | Linux Path |
+| --- | --- | --- |
+| Full IteraBot user profile (for backup) | `%USERPROFILE%\iteracompute` | `~/iteracompute` |
+| Main assistant workspace files | `%USERPROFILE%\iteracompute\bot` | `~/iteracompute/bot` |
+| Conversations, documents & local settings | `%USERPROFILE%\iteracompute\data` | `~/iteracompute/data` |
+| Desktop runtime log | `%USERPROFILE%\iteracompute\logs\desktop.log` | `~/iteracompute/logs/desktop.log` |
 
 ---
 

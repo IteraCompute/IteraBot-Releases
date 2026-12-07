@@ -203,19 +203,28 @@ C930CF20D782318E6C114AC4C37571A8C01DD1C9AEA01F02B80E68B9E630D7E8
 
 ### 4. Linux x64（`.deb`）安装与校验
 
-下载 [`iterabot_0.2.24_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb)，核对 SHA-256 校验值后使用 `apt` 安装：
+下载 [`iterabot_0.2.24_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb)（435.4 MB），核对 SHA-256 校验值后使用 `apt` 安装：
 
 ```bash
+# 1. 校验 SHA-256（v0.2.24）
 sha256sum iterabot_0.2.24_amd64.deb
-# 预期值：f10432ee5e287ac031f8bb9ea4c81f8413f3e0402a3a2340ecf6f89c35da65ca
+# 预期值：965a5db29a8a77e2f33cd0955eb6950eb12b0a4d50a85c50ab9f656df96daaff
 
+# 2. 安装（自动补齐 GTK / NSS / ALSA / libsecret / Python 等运行依赖）
 sudo apt install ./iterabot_0.2.24_amd64.deb
+
+# 3. 从系统应用菜单或终端启动
+iterabot
+
+# 4. 如需卸载（保留 ~/iteracompute/ 下的个人数据）
+sudo apt remove iterabot
 ```
 
 ### 5. 自动更新与卸载
 
-- **应用内自动更新**：客户端启动约 15 秒后及运行期间每小时自动检查本仓库更新。新版下载就绪后，「工作区」旁会出现蓝色「更新」按钮，点击「重启以更新」即可平滑升级，原有账号、会话与工作文件完整保留。
-- **卸载**：可在 Windows「设置 → 应用 → 已安装的应用」中卸载 IteraBot。卸载前如需留存历史记录，请先退出应用并备份下方用户数据目录。
+- **应用内自动更新（Windows x64）**：客户端启动约 15 秒后及运行期间每小时自动检查本仓库更新。新版下载就绪后，「工作区」旁会出现蓝色「更新」按钮，点击「重启以更新」即可平滑升级，原有账号、会话与工作文件完整保留。
+- **Linux 端升级**：前往 [Releases](https://github.com/IteraCompute/IteraBot-Releases/releases) 下载新版 `.deb` 后执行 `sudo apt install ./iterabot_<版本>_amd64.deb` 即可覆盖升级。
+- **卸载**：Windows 端可在「设置 → 应用 → 已安装的应用」中卸载 IteraBot；Linux 端执行 `sudo apt remove iterabot`。本机用户数据目录（Windows：`%USERPROFILE%\iteracompute`，Linux：`~/iteracompute`）默认保留，可按需备份。
 
 ---
 
@@ -225,19 +234,19 @@ sudo apt install ./iterabot_0.2.24_amd64.deb
 
 | 数据类别 | 存储位置 | 权限与保护机制 |
 | --- | --- | --- |
-| **对话记录、工作文档与日志** | 本机磁盘（`%USERPROFILE%\iteracompute`） | 完全保存在本地，随时可备份或删除 |
+| **对话记录、工作文档与日志** | 本机磁盘（Windows：`%USERPROFILE%\iteracompute`，Linux：`~/iteracompute/`） | 完全保存在本地，随时可备份或删除 |
 | **账号凭据与应用授权令牌** | 本机加密保险箱 | 按助手与读写范围细分授权，可随时撤销 |
 | **模型推理请求** | IteraCompute 或你指定的模型服务 | 仅在对话执行时发送当前轮次所需上下文 |
 | **外部写入（发邮件、发布、执行命令）** | 仅在获得你的明确授权后执行 | 敏感操作均弹出清晰预览与审批卡片 |
 
-### Windows 本机数据目录
+### 本机数据目录
 
-| 用途 | 资源管理器地址栏路径 |
-| --- | --- |
-| 备份完整 IteraBot 用户目录 | `%USERPROFILE%\iteracompute` |
-| 主助手的工作文件 | `%USERPROFILE%\iteracompute\bot` |
-| 会话记录、资料文档与本地配置 | `%USERPROFILE%\iteracompute\data` |
-| 桌面端运行日志 | `%USERPROFILE%\iteracompute\logs\desktop.log` |
+| 用途 | Windows 路径 | Linux 路径 |
+| --- | --- | --- |
+| 备份完整 IteraBot 用户目录 | `%USERPROFILE%\iteracompute` | `~/iteracompute` |
+| 主助手的工作文件 | `%USERPROFILE%\iteracompute\bot` | `~/iteracompute/bot` |
+| 会话记录、资料文档与本地配置 | `%USERPROFILE%\iteracompute\data` | `~/iteracompute/data` |
+| 桌面端运行日志 | `%USERPROFILE%\iteracompute\logs\desktop.log` | `~/iteracompute/logs/desktop.log` |
 
 ---
 
