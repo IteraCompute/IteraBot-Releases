@@ -208,7 +208,7 @@ C930CF20D782318E6C114AC4C37571A8C01DD1C9AEA01F02B80E68B9E630D7E8
 ```bash
 # 1. 校验 SHA-256（v0.2.24）
 sha256sum iterabot_0.2.24_amd64.deb
-# 预期值：965a5db29a8a77e2f33cd0955eb6950eb12b0a4d50a85c50ab9f656df96daaff
+# 预期值：7f04809af01341c988130b7c6ec4686c581d1e0c2bd9b129913c2d3d3028a8d8
 
 # 2. 安装（自动补齐 GTK / NSS / ALSA / libsecret / Python 等运行依赖）
 sudo apt install ./iterabot_0.2.24_amd64.deb
