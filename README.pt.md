@@ -36,7 +36,7 @@
     <img src="https://img.shields.io/github/downloads/IteraCompute/IteraBot-Releases/total?style=for-the-badge&color=10B981&label=Downloads" alt="Downloads" />
   </a>
   <a href="#downloads">
-    <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20x64-090D16?style=for-the-badge&logo=linux&logoColor=white" alt="Windows x64" />
+    <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-090D16?style=for-the-badge" alt="Windows, macOS e Linux" />
   </a>
   <a href="#languages">
     <img src="https://img.shields.io/badge/UI%20Languages-16%20Built--in-6366F1?style=for-the-badge" alt="16 idiomas" />
@@ -47,7 +47,7 @@
 </p>
 
 <p>
-  <strong><a href="https://github.com/IteraCompute/IteraBot-Releases/releases/latest">⬇️ Baixar última versão (v0.2.23)</a></strong> ·
+  <strong><a href="#downloads">⬇️ Baixar última versão (macOS v0.2.27 · Linux v0.2.26 · Windows v0.2.24)</a></strong> ·
   <a href="#all-versions">📦 Todas as versões</a> ·
   <a href="#features">✨ Recursos</a> ·
   <a href="#screenshots">🖼️ Capturas de tela</a> ·
@@ -71,13 +71,13 @@
 
 Este repositório é a **central pública oficial de downloads e atualizações automáticas** do **IteraBot**. Baixe o instalador mais recente abaixo ou escolha qualquer versão anterior no [Arquivo do GitHub Releases](https://github.com/IteraCompute/IteraBot-Releases/releases).
 
-### Últimas versões · Linux `v0.2.24` (2026-12-07) e Windows `v0.2.23` (2026-12-06)
+### Últimas versões · macOS `v0.2.27` (2026-12-08) · Linux `v0.2.26` (2026-12-07) · Windows `v0.2.24` (2026-12-07)
 
 | Plataforma | Arquitetura | Pacote | Tamanho | Status | Download |
 | --- | --- | --- | ---: | --- | --- |
-| **Windows 10 / 11** | `x64` | Instalador NSIS (`.exe`) · Atualização automática | 224.9 MB | ✅ Disponível | **[Baixar v0.2.23](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe)** · [Notas](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/SHA256SUMS.txt) |
-| **macOS** | Apple Silicon / Intel | `.dmg` / `.app` | — | 🔜 Em breve | [Acompanhar Releases](https://github.com/IteraCompute/IteraBot-Releases/releases) |
-| **Linux (Ubuntu / Debian)** | `x86_64` | Pacote Debian (`.deb`) | 435.4 MB | ✅ Disponível | **[Baixar v0.2.24](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb)** · [Notas](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/SHA256SUMS-linux.txt) |
+| **Windows 10 / 11** | `x64` | Instalador NSIS (`.exe`) · Atualização automática | 228.3 MB | ✅ Disponível | **[Baixar v0.2.24](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/Iterabot-0.2.24-windows-x64-setup.exe)** · [Notas](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/SHA256SUMS.txt) |
+| **macOS (Apple Silicon)** | `arm64` | Imagem de disco assinada (`.dmg`) | 417.2 MB | ✅ Disponível | **[Baixar v0.2.27](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.27/Iterabot-0.2.27-macos-arm64.dmg)** · [Notas](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.27) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.27/SHA256SUMS-macos.txt) |
+| **Linux (Ubuntu / Debian)** | `x86_64` | Pacote Debian (`.deb`) | 241.9 MB | ✅ Disponível | **[Baixar v0.2.26](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.26/iterabot_0.2.26_amd64.deb)** · [Notas](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.26) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.26/SHA256SUMS-linux.txt) |
 
 <a id="all-versions"></a>
 
@@ -87,8 +87,11 @@ Todas as versões publicadas permanecem disponíveis em [GitHub Releases](https:
 
 | Versão | Data | Plataforma | Tamanho | Instalador direto | Notas |
 | --- | --- | --- | ---: | --- | --- |
-| **`v0.2.24` (Linux mais recente)** | 2026-12-07 | Linux x64 (`.deb`) | 435.4 MB | [`iterabot_0.2.24_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb) | [Notas e SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) |
-| **`v0.2.23` (Windows mais recente)** | 2026-12-06 | Windows x64 | 224.9 MB | [`Iterabot-0.2.23-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe) | [Notas e SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) |
+| **`v0.2.27` (macOS mais recente)** | 2026-12-08 | macOS arm64 (`.dmg`) | 417.2 MB | [`Iterabot-0.2.27-macos-arm64.dmg`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.27/Iterabot-0.2.27-macos-arm64.dmg) | [Notas e SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.27) |
+| **`v0.2.26` (Linux mais recente)** | 2026-12-07 | Linux x64 (`.deb`) | 241.9 MB | [`iterabot_0.2.26_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.26/iterabot_0.2.26_amd64.deb) | [Notas e SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.26) |
+| `v0.2.25` | 2026-12-07 | Linux x64 (`.deb`) | 435.5 MB | [`iterabot_0.2.25_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.25/iterabot_0.2.25_amd64.deb) | [Notas e SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.25) |
+| **`v0.2.24` (Windows mais recente)** | 2026-12-07 | Windows x64 / macOS arm64 / Linux x64 | 228.3 MB | [`Iterabot-0.2.24-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/Iterabot-0.2.24-windows-x64-setup.exe) | [Notas e SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) |
+| `v0.2.23` | 2026-12-06 | Windows x64 | 224.9 MB | [`Iterabot-0.2.23-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe) | [Notas e SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) |
 | `v0.2.22` | 2026-12-03 | Windows x64 | 220.1 MB | [`Iterabot-0.2.22-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.22/Iterabot-0.2.22-windows-x64-setup.exe) | [Notas](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.22) |
 | `v0.2.21` | 2026-12-01 | Windows x64 | 215.2 MB | [`Iterabot-0.2.21-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.21/Iterabot-0.2.21-windows-x64-setup.exe) | [Notas](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.21) |
 | `v0.2.20` | 2026-11-29 | Windows x64 | 195.0 MB | [`Iterabot-0.2.20-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.20/Iterabot-0.2.20-windows-x64-setup.exe) | [Notas](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.20) |
@@ -155,18 +158,35 @@ Todas as versões publicadas permanecem disponíveis em [GitHub Releases](https:
 
 <a id="quick-start"></a>
 
-## 🚀 Início rápido (Windows x64)
+## 🚀 Início rápido (Windows / macOS / Linux)
 
+**Windows x64**:
 1. Verifique se seu PC utiliza Windows 10/11 64 bits (`x64`) em **Configurações → Sistema → Sobre**.
-2. Baixe [`Iterabot-0.2.23-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe) e valide o SHA-256 no PowerShell:
+2. Baixe [`Iterabot-0.2.24-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/Iterabot-0.2.24-windows-x64-setup.exe) e valide o SHA-256 no PowerShell:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Iterabot-0.2.23-windows-x64-setup.exe
-# Esperado: C930CF20D782318E6C114AC4C37571A8C01DD1C9AEA01F02B80E68B9E630D7E8
+Get-FileHash -Algorithm SHA256 .\Iterabot-0.2.24-windows-x64-setup.exe
+# Esperado: B302E93676E2ECC0429E25F4A69A1881C7826788F920B0F6F6B8B1EF88E60FAD
 ```
 
 3. Conclua o instalador, abra o **IteraBot** e faça login com sua conta **IteraCompute** ou configure seu provedor em **Settings → Models**.
-4. Atualizações futuras são baixadas automaticamente em segundo plano e aplicadas pelo botão azul **Updates**.
+
+**macOS (Apple Silicon `.dmg`)**:
+
+```bash
+shasum -a 256 Iterabot-0.2.27-macos-arm64.dmg
+# Esperado: 2f8fbb8b090c77e1951ac43e3a9dbcbb7889d31ef1ef12a8bc48eb8e831c8866
+# Abra o .dmg e arraste Iterabot.app para a pasta Applications
+```
+
+**Linux x64 (`.deb`)**:
+
+```bash
+sha256sum iterabot_0.2.26_amd64.deb
+# Esperado: 472cd70f47df5854b340dc30502f751c64b428cdd67105755119cdd84adaffbe
+sudo apt install ./iterabot_0.2.26_amd64.deb
+iterabot
+```
 
 <a id="languages"></a>
 

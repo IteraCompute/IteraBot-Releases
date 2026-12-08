@@ -36,7 +36,7 @@
     <img src="https://img.shields.io/github/downloads/IteraCompute/IteraBot-Releases/total?style=for-the-badge&color=10B981&label=Downloads" alt="Downloads" />
   </a>
   <a href="#downloads">
-    <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20x64-090D16?style=for-the-badge&logo=linux&logoColor=white" alt="Windows x64" />
+    <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-090D16?style=for-the-badge" alt="Windows, macOS, and Linux" />
   </a>
   <a href="#languages">
     <img src="https://img.shields.io/badge/UI%20Languages-16%20Built--in-6366F1?style=for-the-badge" alt="16 UI Languages" />
@@ -47,7 +47,7 @@
 </p>
 
 <p>
-  <strong><a href="https://github.com/IteraCompute/IteraBot-Releases/releases/latest">⬇️ 最新版をダウンロード (v0.2.23)</a></strong> ·
+  <strong><a href="#downloads">⬇️ 最新版をダウンロード（macOS v0.2.27 · Linux v0.2.26 · Windows v0.2.24）</a></strong> ·
   <a href="#all-versions">📦 全バージョン一覧</a> ·
   <a href="#features">✨ 主な機能</a> ·
   <a href="#screenshots">🖼️ スクリーンショット</a> ·
@@ -71,13 +71,13 @@
 
 このリポジトリは **IteraBot** の**公式公開ダウンロードおよびアプリ内自動アップデート配信チャネル**です。最新版または [GitHub Releases アーカイブ](https://github.com/IteraCompute/IteraBot-Releases/releases) から任意の過去バージョンをダウンロードできます。
 
-### 最新リリース · Linux `v0.2.24`（2026-12-07）& Windows `v0.2.23`（2026-12-06）
+### 最新リリース · macOS `v0.2.27`（2026-12-08）· Linux `v0.2.26`（2026-12-07）· Windows `v0.2.24`（2026-12-07）
 
 | プラットフォーム | アーキテクチャ | パッケージ | サイズ | 状態 | ダウンロード |
 | --- | --- | --- | ---: | --- | --- |
-| **Windows 10 / 11** | `x64` | NSIS インストーラー（`.exe`）· 自動更新対応 | 224.9 MB | ✅ 公開中 | **[v0.2.23 をダウンロード](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe)** · [リリースノート](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/SHA256SUMS.txt) |
-| **macOS** | Apple Silicon / Intel | `.dmg` / `.app` | — | 🔜 予定 | [Releases を確認](https://github.com/IteraCompute/IteraBot-Releases/releases) |
-| **Linux (Ubuntu / Debian)** | `x86_64` | Debian パッケージ（`.deb`） | 435.4 MB | ✅ 公開中 | **[v0.2.24 をダウンロード](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb)** · [リリースノート](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/SHA256SUMS-linux.txt) |
+| **Windows 10 / 11** | `x64` | NSIS インストーラー（`.exe`）· 自動更新対応 | 228.3 MB | ✅ 公開中 | **[v0.2.24 をダウンロード](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/Iterabot-0.2.24-windows-x64-setup.exe)** · [リリースノート](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/SHA256SUMS.txt) |
+| **macOS (Apple Silicon)** | `arm64` | 署名済みディスクイメージ（`.dmg`） | 417.2 MB | ✅ 公開中 | **[v0.2.27 をダウンロード](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.27/Iterabot-0.2.27-macos-arm64.dmg)** · [リリースノート](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.27) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.27/SHA256SUMS-macos.txt) |
+| **Linux (Ubuntu / Debian)** | `x86_64` | Debian パッケージ（`.deb`） | 241.9 MB | ✅ 公開中 | **[v0.2.26 をダウンロード](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.26/iterabot_0.2.26_amd64.deb)** · [リリースノート](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.26) · [SHA256SUMS](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.26/SHA256SUMS-linux.txt) |
 
 <a id="all-versions"></a>
 
@@ -87,8 +87,11 @@
 
 | バージョン | 公開日 | プラットフォーム | サイズ | 直接ダウンロード | リリースノート |
 | --- | --- | --- | ---: | --- | --- |
-| **`v0.2.24`（Linux 最新）** | 2026-12-07 | Linux x64 (`.deb`) | 435.4 MB | [`iterabot_0.2.24_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/iterabot_0.2.24_amd64.deb) | [詳細・SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) |
-| **`v0.2.23`（Windows 最新）** | 2026-12-06 | Windows x64 | 224.9 MB | [`Iterabot-0.2.23-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe) | [詳細・SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) |
+| **`v0.2.27`（macOS 最新）** | 2026-12-08 | macOS arm64 (`.dmg`) | 417.2 MB | [`Iterabot-0.2.27-macos-arm64.dmg`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.27/Iterabot-0.2.27-macos-arm64.dmg) | [詳細・SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.27) |
+| **`v0.2.26`（Linux 最新）** | 2026-12-07 | Linux x64 (`.deb`) | 241.9 MB | [`iterabot_0.2.26_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.26/iterabot_0.2.26_amd64.deb) | [詳細・SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.26) |
+| `v0.2.25` | 2026-12-07 | Linux x64 (`.deb`) | 435.5 MB | [`iterabot_0.2.25_amd64.deb`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.25/iterabot_0.2.25_amd64.deb) | [詳細・SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.25) |
+| **`v0.2.24`（Windows 最新）** | 2026-12-07 | Windows x64 / macOS arm64 / Linux x64 | 228.3 MB | [`Iterabot-0.2.24-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/Iterabot-0.2.24-windows-x64-setup.exe) | [詳細・SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.24) |
+| `v0.2.23` | 2026-12-06 | Windows x64 | 224.9 MB | [`Iterabot-0.2.23-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe) | [詳細・SHA-256](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.23) |
 | `v0.2.22` | 2026-12-03 | Windows x64 | 220.1 MB | [`Iterabot-0.2.22-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.22/Iterabot-0.2.22-windows-x64-setup.exe) | [詳細](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.22) |
 | `v0.2.21` | 2026-12-01 | Windows x64 | 215.2 MB | [`Iterabot-0.2.21-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.21/Iterabot-0.2.21-windows-x64-setup.exe) | [詳細](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.21) |
 | `v0.2.20` | 2026-11-29 | Windows x64 | 195.0 MB | [`Iterabot-0.2.20-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.20/Iterabot-0.2.20-windows-x64-setup.exe) | [詳細](https://github.com/IteraCompute/IteraBot-Releases/releases/tag/v0.2.20) |
@@ -155,18 +158,35 @@
 
 <a id="quick-start"></a>
 
-## 🚀 クイックスタート（Windows x64）
+## 🚀 クイックスタート（Windows / macOS / Linux）
 
+**Windows x64**:
 1. Windows の「設定 → システム → バージョン情報」で **x64 ベース プロセッサ**であることを確認します。
-2. [`Iterabot-0.2.23-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.23/Iterabot-0.2.23-windows-x64-setup.exe) をダウンロードし、PowerShell で SHA-256 を検証します：
+2. [`Iterabot-0.2.24-windows-x64-setup.exe`](https://github.com/IteraCompute/IteraBot-Releases/releases/download/v0.2.24/Iterabot-0.2.24-windows-x64-setup.exe) をダウンロードし、PowerShell で SHA-256 を検証します：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Iterabot-0.2.23-windows-x64-setup.exe
-# 期待値: C930CF20D782318E6C114AC4C37571A8C01DD1C9AEA01F02B80E68B9E630D7E8
+Get-FileHash -Algorithm SHA256 .\Iterabot-0.2.24-windows-x64-setup.exe
+# 期待値: B302E93676E2ECC0429E25F4A69A1881C7826788F920B0F6F6B8B1EF88E60FAD
 ```
 
 3. インストーラーを実行して **IteraBot** を起動し、**IteraCompute** アカウントでサインインするか「Settings → Models」からお好みのモデルプロバイダーを設定します。
-4. 以降の更新はアプリ内で自動検出され、「Workspace」横の青い **Updates** ボタンから再起動するだけでアップグレードできます。
+
+**macOS (Apple Silicon `.dmg`)**:
+
+```bash
+shasum -a 256 Iterabot-0.2.27-macos-arm64.dmg
+# 期待値: 2f8fbb8b090c77e1951ac43e3a9dbcbb7889d31ef1ef12a8bc48eb8e831c8866
+# DMG を開いて Iterabot.app を Applications フォルダへドラッグします
+```
+
+**Linux x64 (`.deb`)**:
+
+```bash
+sha256sum iterabot_0.2.26_amd64.deb
+# 期待値: 472cd70f47df5854b340dc30502f751c64b428cdd67105755119cdd84adaffbe
+sudo apt install ./iterabot_0.2.26_amd64.deb
+iterabot
+```
 
 <a id="languages"></a>
 
